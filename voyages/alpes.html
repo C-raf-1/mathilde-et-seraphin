@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Road trip dans les Alpes — Mathilde &amp; Séraphin</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- CSS et JS de Leaflet (pour la carte interactive) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <!-- Menu de navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo">M &amp; S ☀️</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../histoire.html">Notre Histoire</a></li>
+        <li><a href="../nous.html">Nous deux</a></li>
+        <li><a href="../voyage.html" class="active">Voyages</a></li>
+        <li><a href="../sport.html">Sport</a></li>
+        <li><a href="../bouffe.html">Bouffe</a></li>
+        <li><a href="../quizz.html">Quizz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- En-tête Aventure -->
+    <section class="page-header alpes-hero">
+      <a href="../voyage.html" class="back-link">← Retour aux voyages</a>
+      <h1>Road trip dans les Alpes 🏔️</h1>
+      <p class="subtitle">25 – 30 juillet 2026 • Une semaine en roue libre dans le Defender, du fromage et beaucoup de fous rires</p>
+
+      <!-- 4 badges façon tableau de bord -->
+      <div class="stats-strip">
+        <div class="stat-pill">🚙 <strong>Véhicule :</strong> Defender</div>
+        <div class="stat-pill">🛏️ <strong>Nuits :</strong> 5 nuits dedans</div>
+        <div class="stat-pill">📍 <strong>Étapes :</strong> Stop • Annecy • Beaufortain • La Clusaz • Manigod</div>
+      </div>
+
+      <!-- Mini-navigation entre les étapes -->
+      <div class="itineraire-pills">
+        <a href="#stop">1. Le covoit improvisé</a>
+        <span>→</span>
+        <a href="#annecy">2. Annecy</a>
+        <span>→</span>
+        <a href="#beaufortain">3. Le Beaufortain</a>
+        <span>→</span>
+        <a href="#la-clusaz">4. La Clusaz &amp; Aravis</a>
+        <span>→</span>
+        <a href="#defender">Le Defender</a>
+      </div>
+    </section>
+
+    <!-- Carte interactive Leaflet -->
+    <section class="map-section">
+      <h2>Notre itinéraire sur la carte 🗺️</h2>
+      <p class="map-hint">Clique sur les marqueurs pour voir les étapes (et repérer nos petits détours).</p>
+      <div id="map-alpes"></div>
+    </section>
+
+    <!-- Les étapes du road trip -->
+    <section class="etapes-container">
+
+      <!-- ÉTAPE 1 : LE STOP / COVOIT VERS ANNECY -->
+      <article class="etape-card" id="stop">
+        <div class="etape-header">
+          <span class="voyage-date">Étape 1</span>
+          <h2>L'aller en mode « auto-stop »</h2>
+        </div>
+        <p class="voyage-text">
+          Avant même de vraiment commencer le road trip, prise en stop de 2 personnes dont j'ai oublié le nom mdrr, pour les descendre jusqu'à Annecy. Surtout quand j'ai appelé le gars par le mauvais prénom 3 fois. Même aujourd'hui, je ne me souviens toujours pas de leurs prénoms.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/trajetDefAlpes.jpg" alt="L'aller vers Annecy">
+          <img src="../images/voyages/alpes/dodoDefJour1Alpes.jpg" alt="Le Defender bien rempli">
+          <img src="../images/voyages/alpes/bebouSurLeDefAlpes.jpg" alt="Bonne ambiance sur la route">
+        </div>
+      </article>
+
+      <!-- ÉTAPE 2 : ANNECY -->
+      <article class="etape-card" id="annecy">
+        <div class="etape-header">
+          <span class="voyage-date">Étape 2</span>
+          <h2>Annecy &amp; son lac 🏞️</h2>
+        </div>
+        <p class="voyage-text">
+          Première vraie escale au bord du lac d'Annecy. On a flâné dans la ville, profité du soleil, fait du pédalo et lancé officiellement notre semaine de vanlife en amoureux dans le Defender.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/pedaloAlpes.jpg" alt="Pédalo">
+          <img src="../images/voyages/alpes/visiteAnncyAlpes.jpg" alt="Vieille ville d'Annecy">
+          <img src="../images/voyages/alpes/vueAnncy.jpg" alt="Nous deux à Annecy">
+        </div>
+        <p class="jour-titre">Le soir 🌙</p>
+        <p class="voyage-text">
+          Dodo sans aucun wifi dans les hauteurs du lac, dans un bois qui faisait très peur à bébouu, + anniversaire de bébou en ce 25 juillet !
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/annivBebouAlpes.jpg" alt="Anniversaire de bébou">
+          <img src="../images/voyages/alpes/defBivoic1Alpes.jpg" alt="Bivouac dans les bois">
+          <img src="../images/voyages/alpes/gateauaAnnivAlpes.jpg" alt="Gâteau d'anniversaire">
+        </div>
+      </article>
+
+      <!-- ÉTAPE 3 : LE BEAUFORTAIN -->
+      <article class="etape-card" id="beaufortain">
+        <div class="etape-header">
+          <span class="voyage-date">Étape 3</span>
+          <h2>Le Beaufortain &amp; Lac de Roselend </h2>
+        </div>
+
+        <p class="jour-titre">Jour 1 : Le rondin de bois &amp; le bivouac partagé</p>
+        <p class="voyage-text">
+          Trajet où on s'est fait bloquer sur la route par un rondin de bois, puis découverte du magnifique lac de Roselend. Le soir, on s'est retrouvés sur un spot de bivouac que je ne voulais pas du tout parce qu'il y avait des gens juste à côté haha.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/arbreRouteAlpes.jpg" alt="Rondin de bois sur la route">
+          <img src="../images/voyages/alpes/lacRoselendAlpes.jpg" alt="Lac de Roselend">
+          <img src="../images/voyages/alpes/BivouacVoisinsAlpes.jpg" alt="Bivouac avec les voisins">
+        </div>
+
+        <p class="jour-titre">Jour 2 : Grosse rando, squattage de prise &amp; 1000 Bornes</p>
+        <p class="voyage-text">
+          Le jour suivant, magnifique rando où on a monté le rocher de je sais plus quoi haha (tu me le rapelera toi qui te souviens de tout), suivie d'un petit verre super chill en bas de la montagne. On a squatté l'électricité du refuge pour recharger tous nos téléphones haha. Et le soir, super bivouac avec vue sur le lac de Roselend où je t'ai défoncée au 1000 Bornes.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/rendorocherAlpes.jpg" alt="Randonnée dans le Beaufortain">
+          <img src="../images/voyages/alpes/pauseVerre1Alpes.jpg" alt="Pause verre et chargeur au refuge">
+          <img src="../images/voyages/alpes/bivouacJour3Alpes.jpg" alt="Bivouac vue lac et 1000 Bornes">
+        </div>
+      </article>
+
+      <!-- ÉTAPE 4 : LA CLUSAZ & CHAÎNE DES ARAVIS -->
+      <article class="etape-card" id="la-clusaz">
+        <div class="etape-header">
+          <span class="voyage-date">Étape 4</span>
+          <h2>Vers La Clusaz, Les Aravis &amp; Manigod 🏔️</h2>
+        </div>
+
+        <p class="jour-titre">Jour 1 : Rando, Coca &amp; vue sur les Aravis</p>
+        <p class="voyage-text">
+          Une bonne rando avec supplément Coca bien frais à l'arrivée, puis route vers La Clusaz. Le soir, bivouac sur la bordure de la chaîne des Aravis avec une vue tout simplement magnifique.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/rendoCocaE4J1Alpes.jpg" alt="Rando et supplément Coca">
+          <img src="../images/voyages/alpes/nousAravis.jpg" alt="nous aravis">
+          <img src="../images/voyages/alpes/bivouacAravisAlpes.jpg" alt="Bivouac bordure des Aravis">
+        </div>
+
+        <p class="jour-titre">Jour 2 : Rando dans les bois &amp; nuit flippante pour bebou</p>
+        <p class="voyage-text">
+          Rando dans les bois récompensée par un bon Coca au bar juste après. Le soir, bivouac entre Le Grand-Bornand et La Clusaz... encore dans un bois qui faisait bien peur à bébou !
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/rendoDansLesBoisAlpes.jpg" alt="Rando dans les bois">
+          <img src="../images/voyages/alpes/rendococaDernier.jpg" alt="Le Coca bien mérité au bar">
+          <img src="../images/voyages/alpes/bivouacAvantDernierAlpes.jpg" alt="Bivouac entre Le Grand-Bornand et La Clusaz">
+        </div>
+
+        <p class="jour-titre">Jour 3 : Dernière rando &amp; Manigod</p>
+        <p class="voyage-text">
+          Dernière rando du séjour, suivie d'un bivouac en dessous de Manigod avec grand rangement du Defender en vue du retour à Paris le lendemain.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/alpes/derniereRando.jpg" alt="Dernière rando">
+          <img src="../images/voyages/alpes/dernierBivouac.jpg" alt="Bivouac sous Manigod">
+          <img src="../images/voyages/alpes/rengementDef.jpg" alt="Rangement du Defender">
+        </div>
+      </article>
+
+      <!-- SECTION SPÉCIALE : LA VIE DANS LE DEFENDER -->
+      <article class="etape-card defender-card" id="defender">
+        <div class="etape-header">
+          <span class="voyage-date">Notre maison roulante</span>
+          <h2>La vie dans le Defender 🚙</h2>
+        </div>
+        
+        <div class="voyage-photos photos-4">
+          <img src="../images/voyages/alpes/interieurDefAlpes.jpg" alt="Intérieur du Defender">
+          <img src="../images/voyages/alpes/ReveilVueAlpes.jpg" alt="Réveil avec vue">
+          <img src="../images/voyages/alpes/petitDejAlpes.jpg" alt="Petit-déjeuner au bord de la route">
+          <img src="../images/voyages/alpes/CampementAlpes.jpg" alt="Campement du soir">
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Tops & Flops -->
+    <section class="tops-flops-section">
+      <h2>Les Tops &amp; Flops du road trip</h2>
+      <div class="tops-flops-grid">
+        <div class="tf-card tf-top">
+          <h3>⭐ Nos 3 meilleurs souvenirs</h3>
+          <ul>
+            <li>Les réveils de fou face aux montagnes depuis le Defender.</li>
+            <li>Etre avec toi tout le temps.</li>
+            <li>Ma victoire écrasante au 1000 Bornes devant le lac de Roselend.</li>
+          </ul>
+        </div>
+        <div class="tf-card tf-flop">
+          <h3> Les petits fails / anecdotes</h3>
+          <ul>
+            <li>Avoir appelé le pote de Mathilde par le mauvais prénom 3 fois sur la route d'Annecy (et toujours pas savoir comment il s'appelle).</li>
+            <li>Le rondin de bois en plein milieu de la route + les bois flippants la nuit + 5ieme du def qui passait plus mdrr</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilan en chiffres -->
+    <section class="bilan-section">
+      <h2>Bilan en chiffres 📊</h2>
+      <div class="bilan-grid">
+        <div class="bilan-box">
+          <span class="bilan-num">6</span>
+          <small>jours de road trip</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">5</span>
+          <small>nuits en Defender</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">0</span>
+          <small>prénom retenu à l'aller</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">10/10</span>
+          <small>note du voyage</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fait avec amour (et du HTML/CSS) — Joyeux Noël ❤️</p>
+  </footer>
+
+  <!-- Script de la carte interactive Leaflet -->
+  <script>
+    const map = L.map('map-alpes').setView([45.80, 6.45], 9);
+
+    L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+      attribution: '© OpenStreetMap © OpenTopoMap',
+      maxZoom: 17
+    }).addTo(map);
+
+    const etapes = [
+      {
+        coords: [45.8992, 6.1294],
+        titre: "Annecy 🏞️",
+        note: "Pédalo, visite et 1er bivouac (anniversaire de bébou !)."
+      },
+      {
+        coords: [45.6911, 6.6256],
+        titre: "Lac de Roselend 🧀",
+        note: "Rondin de bois, grosse rando, refuge et 1000 Bornes !"
+      },
+      {
+        coords: [45.9044, 6.4231],
+        titre: "La Clusaz & Aravis 🏔️",
+        note: "Bivouac vue Aravis et Coca post-rando."
+      },
+      {
+        coords: [45.8622, 6.3961],
+        titre: "Manigod 🚙",
+        note: "Dernière rando et grand rangement du Defender."
+      }
+    ];
+
+    const ligneCoords = [];
+    etapes.forEach(etape => {
+      L.marker(etape.coords)
+        .addTo(map)
+        .bindPopup(`<b>${etape.titre}</b><br>${etape.note}`);
+      ligneCoords.push(etape.coords);
+    });
+
+    const ligne = L.polyline(ligneCoords, {
+      color: '#e05780',
+      weight: 4,
+      dashArray: '8, 8'
+    }).addTo(map);
+
+    map.fitBounds(ligne.getBounds(), { padding: [45, 45] });
+  </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathilde &amp; Séraphin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">M &amp; S</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="histoire.html">Notre Histoire</a></li>
+        <li><a href="nous.html">Nous deux</a></li>
+        <li><a href="voyage.html">Voyages</a></li>
+        <li><a href="sport.html">Sport</a></li>
+        <li><a href="bouffe.html">Bouffe</a></li>
+        <li><a href="quizz.html">Quizz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-photo">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Mathilde &amp; Séraphin</h1>
+        <p class="subtitle">Un petit site fait maison pour garder trace de notre première année, de nos voyages et de tout ce qu'on a mangé.</p>
+
+        <div class="compteur-box">
+          <p class="compteur-titre">On s'aime depuis</p>
+          <div id="compteur" class="compteur">
+            <div class="temps"><span id="jours">0</span><small>jours</small></div>
+            <div class="temps"><span id="heures">0</span><small>heures</small></div>
+            <div class="temps"><span id="minutes">0</span><small>min</small></div>
+            <div class="temps"><span id="secondes">0</span><small>sec</small></div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button type="button" id="btn-souvenir" class="btn btn-souvenir-main">Tirer un souvenir au hasard</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="edito-section">
+      <div class="edito-card">
+        <span class="edito-tag">Édito de Noël</span>
+        <h2>Joyeux Noël mon amour</h2>
+        <p>
+          J'avais envie de te coder un petit endroit rien qu'à nous. Un endroit qui raconte notre première année : des premiers bisous à Lisbonne à nos 1 an à Toulouse, en passant par le Defender dans les Alpes, les gyros en Grèce et beaucoup trop de bouffe.
+        </p>
+        <p class="edito-signature">— Séraphin</p>
+      </div>
+    </section>
+
+    <section class="shortcuts-section">
+      <h2>Parcourir le site</h2>
+      <div class="shortcuts-grid">
+        <a href="histoire.html" class="shortcut-card">
+          <h3>Notre Histoire</h3>
+          <p>La frise de juillet 2025 jusqu'à nos 1 an.</p>
+        </a>
+        <a href="nous.html" class="shortcut-card">
+          <h3>Nous deux</h3>
+          <p>Nos profils, tes talents DGSE et mes avions.</p>
+        </a>
+        <a href="voyage.html" class="shortcut-card">
+          <h3>Nos Voyages</h3>
+          <p>13 escapades dont les pages Alpes et Grèce avec cartes.</p>
+        </a>
+        <a href="bouffe.html" class="shortcut-card">
+          <h3>Carnet Bouffe</h3>
+          <p>Nos meilleurs restos, gyros, pastéis de nata et cookies.</p>
+        </a>
+        <a href="sport.html" class="shortcut-card">
+          <h3>Sport</h3>
+          <p>Nos chronos de référence et nos courses ensemble.</p>
+        </a>
+        <a href="quizz.html" class="shortcut-card">
+          <h3>Quizz</h3>
+          <p>Normalement t'auras 20 vu comment tu sais toujours tout.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="galerie-section">
+      <h2>Quelques souvenirs en images</h2>
+      <div class="galerie-grid">
+        <figure class="photo-card">
+          <img src="images/accueil/image2.jpg" alt="Bisous en Grèce">
+          <figcaption>Gros bisous en Grèce</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="images/voyages/bisouIronman.jpg" alt="Bisous en plein Ironman">
+          <figcaption>Bisous en wifi en plein Ironman</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="images/voyages/datea4Deauville.jpg" alt="Notre couple miroir">
+          <figcaption>Notre couple miroir</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-souvenir" class="modal-overlay" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" id="close-modal" class="modal-close" aria-label="Fermer">&times;</button>
+      <span class="voyage-date" id="souvenir-lieu">Souvenir</span>
+      <h3 id="souvenir-titre">Titre du souvenir</h3>
+      <img id="souvenir-img" src="images/accueil/photo2.jpg" alt="Photo du souvenir">
+      <p id="souvenir-texte">Texte du souvenir.</p>
+      <button type="button" id="btn-autre-souvenir" class="btn btn-primary">Un autre souvenir</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Fait avec amour (et du HTML/CSS) — Joyeux Noël</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

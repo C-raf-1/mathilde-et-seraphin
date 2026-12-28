@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sport &amp; Défis — Mathilde &amp; Séraphin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Menu de navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">M &amp; S ☀️</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="histoire.html">Notre Histoire</a></li>
+        <li><a href="nous.html">Nous deux</a></li>
+        <li><a href="voyage.html">Voyages</a></li>
+        <li><a href="sport.html" class="active">Sport</a></li>
+        <li><a href="bouffe.html">Bouffe</a></li>
+        <li><a href="quizz.html">Quizz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Sport &amp; Défis 🏃‍♀️🚴‍♂️</h1>
+      <p class="subtitle">Parce qu'avant d'être de grands gourmands, on passe quand même beaucoup de temps à transpirer ensemble !</p>
+    </section>
+
+    <!-- Tableau des temps de référence + Formulaire de mise à jour -->
+    <section class="records-section">
+      <h2>Nos temps de référence ⏱️</h2>
+      <p class="records-subtitle">Mets à jour nos records directement ci-dessous (sauvegardés sur cet appareil).</p>
+
+      <div class="table-wrapper">
+        <table class="records-table">
+          <thead>
+            <tr>
+              <th>Épreuve</th>
+              <th>Mathilde</th>
+              <th>Séraphin</th>
+            </tr>
+          </thead>
+          <tbody id="records-tbody">
+            <!-- Rempli automatiquement par JavaScript -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Formulaire de mise à jour -->
+      <form id="records-form" class="records-form">
+        <h3>Mettre à jour un chrono</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="input-epreuve">Épreuve</label>
+            <select id="input-epreuve" required>
+              <option value="5km">5 km</option>
+              <option value="10km">10 km</option>
+              <option value="semi">Semi-marathon (21,1 km)</option>
+              <option value="marathon">Marathon (42,2 km)</option>
+              <option value="triS">Triathlon S</option>
+              <option value="triM">Triathlon M</option>
+              <option value="im703">Ironman 70.3</option>
+              <option value="im">Ironman</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="input-athlete">Qui ?</label>
+            <select id="input-athlete" required>
+              <option value="mathilde">Mathilde</option>
+              <option value="seraphin">Séraphin</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="input-temps">Nouveau temps</label>
+            <input type="text" id="input-temps" placeholder="ex: 23:45 ou 1:32:10" required>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enregistrer</button>
+        </div>
+        <div class="form-footer">
+          <span id="records-feedback" class="records-feedback"></span>
+          <button type="button" id="btn-reset-records" class="btn-reset">Réinitialiser</button>
+        </div>
+      </form>
+    </section>
+
+
+    <!-- Historique de nos grands moments sportifs -->
+    <section class="voyages-list">
+
+      <article class="voyage-card">
+        <div class="voyage-top">
+          <div>
+            <span class="voyage-date">4 avril 2026</span>
+            <h2>5 km de Lille — Record de bébou 🏆</h2>
+          </div>
+          <span class="voyage-tag tag-special">Record perso</span>
+        </div>
+        <p class="voyage-text">
+          Mathilde a explosé son record sur 5 km en <strong>24 min 50</strong> ! J'ai eu la chance de courir à ses côtés pendant que je revenais de blessure. Un moment génial avec toute la bande.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="images/voyages/medailleLille.jpg" alt="Médaille 5 km de Lille">
+          <img src="images/voyages/teamLille.jpg" alt="La bande à Lille">
+          <img src="images/histoire/lilleHistoire.jpg" alt="Arrivée du 5 km">
+        </div>
+      </article>
+
+      <article class="voyage-card">
+        <div class="voyage-top">
+          <div>
+            <span class="voyage-date">24 mai 2026</span>
+            <h2>10 km en amoureux sous la canicule 🔥</h2>
+          </div>
+          <span class="voyage-tag tag-love">❤️ À deux</span>
+        </div>
+        <p class="voyage-text">
+          Une chaleur écrasante mais on n'a rien lâché : 10 km courus ensemble jusqu'au bout.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="images/histoire/10kmHistoire.jpg" alt="10 km sous la canicule">
+          <img src="images/voyages/courseToulouse.jpg" alt="Footing ensemble">
+          <img src="images/nous/MathSport.png" alt="Mathilde en mode sport">
+        </div>
+      </article>
+
+      <article class="voyage-card highlight-card">
+        <div class="voyage-top">
+          <div>
+            <span class="voyage-date">Juin &amp; Juillet 2026</span>
+            <h2>Deauville &amp; Ironman 70.3 des Sables-d'Olonne 🏊‍♂️🚴🏃</h2>
+          </div>
+          <span class="voyage-tag tag-amis">Triathlon</span>
+        </div>
+        <p class="voyage-text">
+          D'abord le triathlon de Deauville entre potes suivi d'une belle fête de la musique, puis l'Ironman 70.3 des Sables-d'Olonne avec Éloi, Gustave et Matéo pendant que Mathilde, Tiphaine et Landry étaient là pour mettre l'ambiance au bord du parcours.
+        </p>
+        <div class="voyage-photos photos-4">
+          <img src="images/voyages/triathlonDeauville.jpg" alt="Triathlon de Deauville">
+          <img src="images/voyages/mecaniqueIronman.jpg" alt="Préparation Ironman">
+          <img src="images/voyages/arrivéeIronman.jpg" alt="Arrivée Ironman">
+          <img src="images/voyages/bisouIronman.jpg" alt="Bisou après l'arrivée">
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>Fait avec amour (et du HTML/CSS) — Joyeux Noël ❤️</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Records par défaut (modifiables ici si besoin)
+    const recordsParDefaut = [
+      { id: "5km", label: "5 km", mathilde: "24:50", seraphin: "19:50" },
+      { id: "10km", label: "10 km", mathilde: "—", seraphin: "41:00" },
+      { id: "semi", label: "Semi-marathon (21,1 km)", mathilde: "—", seraphin: "1:33:50" },
+      { id: "marathon", label: "Marathon (42,2 km)", mathilde: "—", seraphin: "3:34:00" },
+      { id: "triS", label: "Triathlon S", mathilde: "—", seraphin: "—" },
+      { id: "triM", label: "Triathlon M", mathilde: "—", seraphin: "—" },
+      { id: "im703", label: "Ironman 70.3", mathilde: "—", seraphin: "6:00:00" },
+      { id: "im", label: "Ironman", mathilde: "—", seraphin: "—" }
+    ];
+
+    const STORAGE_KEY = "ms_records_sport_v1";
+
+    function chargerRecords() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (!saved) return recordsParDefaut.map(r => ({ ...r }));
+      try {
+        return JSON.parse(saved);
+      } catch {
+        return recordsParDefaut.map(r => ({ ...r }));
+      }
+    }
+
+    function sauvegarderRecords(liste) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(liste));
+    }
+
+    let records = chargerRecords();
+
+    function afficherTableau() {
+      const tbody = document.getElementById("records-tbody");
+      tbody.innerHTML = records.map(r => `
+        <tr>
+          <td class="epreuve-cell">${r.label}</td>
+          <td class="temps-cell">${r.mathilde}</td>
+          <td class="temps-cell">${r.seraphin}</td>
+        </tr>
+      `).join("");
+    }
+
+    const form = document.getElementById("records-form");
+    const feedback = document.getElementById("records-feedback");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const epreuveId = document.getElementById("input-epreuve").value;
+      const athlete = document.getElementById("input-athlete").value;
+      const temps = document.getElementById("input-temps").value.trim();
+
+      if (!temps) return;
+
+      const ligne = records.find(r => r.id === epreuveId);
+      if (ligne) {
+        ligne[athlete] = temps;
+        sauvegarderRecords(records);
+        afficherTableau();
+        feedback.textContent = `✅ Temps mis à jour pour ${ligne.label} (${athlete === "mathilde" ? "Mathilde" : "Séraphin"}) : ${temps}`;
+        document.getElementById("input-temps").value = "";
+      }
+    });
+
+    document.getElementById("btn-reset-records").addEventListener("click", () => {
+      records = recordsParDefaut.map(r => ({ ...r }));
+      localStorage.removeItem(STORAGE_KEY);
+      afficherTableau();
+      feedback.textContent = "↩️ Temps par défaut restaurés.";
+    });
+
+    afficherTableau();
+  </script>
+</body>
+</html>

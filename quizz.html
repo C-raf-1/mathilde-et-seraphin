@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Quizz — Mathilde &amp; Séraphin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Menu de navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">M &amp; S ☀️</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="histoire.html">Notre Histoire</a></li>
+        <li><a href="nous.html">Nous deux</a></li>
+        <li><a href="voyage.html">Voyages</a></li>
+        <li><a href="sport.html">Sport</a></li>
+        <li><a href="bouffe.html">Bouffe</a></li>
+        <li><a href="quizz.html" class="active">Quizz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Le Quizz de notre couple 🎲</h1>
+      <p class="subtitle">6 questions pour tester ta mémoire (niveau DGSE) sur notre première année ensemble !</p>
+    </section>
+
+    <section class="quiz-section">
+      <form id="quiz-form" class="quiz-container">
+
+        <!-- Question 1 -->
+        <div class="quiz-card">
+          <span class="voyage-date">Question 1 / 6</span>
+          <h3>Quel est le jour exact où on s'est mis officiellement en couple à Porto ?</h3>
+          <div class="quiz-options">
+            <label><input type="radio" name="q1" value="a"> Le 26 août 2025</label>
+            <label><input type="radio" name="q1" value="b"> Le 22 octobre 2025</label>
+            <label><input type="radio" name="q1" value="c"> Le 6 décembre 2025</label>
+            <label><input type="radio" name="q1" value="d"> Le 29 décembre 2025</label>
+          </div>
+          <p class="quiz-feedback" id="fb-q1"></p>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="quiz-card">
+          <span class="voyage-date">Question 2 / 6</span>
+          <h3>En partant dans les Alpes en Defender, combien de fois j'ai appelé le gars pris en stop par le mauvais prénom ?</h3>
+          <div class="quiz-options">
+            <label><input type="radio" name="q2" value="a"> 0 fois (je suis irréprochable)</label>
+            <label><input type="radio" name="q2" value="b"> 1 petite fois</label>
+            <label><input type="radio" name="q2" value="c"> 3 fois (et je sais toujours pas comment il s'appelle)</label>
+            <label><input type="radio" name="q2" value="d"> Tout le trajet jusqu'à Annecy</label>
+          </div>
+          <p class="quiz-feedback" id="fb-q2"></p>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="quiz-card">
+          <span class="voyage-date">Question 3 / 6</span>
+          <h3>Quel est le record de Mathilde au 5 km de Lille (4 avril 2026) ?</h3>
+          <div class="quiz-options">
+            <label><input type="radio" name="q3" value="a"> 26:10</label>
+            <label><input type="radio" name="q3" value="b"> 24:50</label>
+            <label><input type="radio" name="q3" value="c"> 23:45</label>
+            <label><input type="radio" name="q3" value="d"> 19:50</label>
+          </div>
+          <p class="quiz-feedback" id="fb-q3"></p>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="quiz-card">
+          <span class="voyage-date">Question 4 / 6</span>
+          <h3>Quel petit avion à hélices on a pris pour aller de Naxos à Athènes ?</h3>
+          <div class="quiz-options">
+            <label><input type="radio" name="q4" value="a"> Airbus A380</label>
+            <label><input type="radio" name="q4" value="b"> Mirage 2000</label>
+            <label><input type="radio" name="q4" value="c"> Boeing 737</label>
+            <label><input type="radio" name="q4" value="d"> ATR 72</label>
+          </div>
+          <p class="quiz-feedback" id="fb-q4"></p>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="quiz-card">
+          <span class="voyage-date">Question 5 / 6</span>
+          <h3>Quel est le plat qu'on a le plus mangé pendant notre voyage en Grèce ?</h3>
+          <div class="quiz-options">
+            <label><input type="radio" name="q5" value="a"> Des gyros</label>
+            <label><input type="radio" name="q5" value="b"> Des sushis maison</label>
+            <label><input type="radio" name="q5" value="c"> Des pastéis de nata</label>
+            <label><input type="radio" name="q5" value="d"> Du Beaufort</label>
+          </div>
+          <p class="quiz-feedback" id="fb-q5"></p>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="quiz-card">
+          <span class="voyage-date">Question 6 / 6</span>
+          <h3>Au bivouac face au lac de Roselend, à quel jeu je t'ai défoncée ?</h3>
+          <div class="quiz-options">
+            <label><input type="radio" name="q6" value="a"> Au Skyjo</label>
+            <label><input type="radio" name="q6" value="b"> Au Uno</label>
+            <label><input type="radio" name="q6" value="c"> Au 1000 Bornes</label>
+            <label><input type="radio" name="q6" value="d"> Aux échecs</label>
+          </div>
+          <p class="quiz-feedback" id="fb-q6"></p>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Valider mes réponses ✨</button>
+          <button type="button" id="btn-retry-quiz" class="btn btn-secondary">Recommencer</button>
+        </div>
+
+      </form>
+
+      <!-- Résultat du score -->
+      <div id="quiz-result" class="quiz-result" hidden>
+        <h2 id="quiz-score">0 / 6</h2>
+        <p id="quiz-message"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fait avec amour (et du HTML/CSS) — Joyeux Noël ❤️</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    const bonnesReponses = {
+      q1: { rep: "c", info: "Le 6 décembre 2025 sur le célèbre pont de Porto !" },
+      q2: { rep: "c", info: "3 fois… et j'assume toujours pas." },
+      q3: { rep: "b", info: "24:50 ! Un énorme chrono." },
+      q4: { rep: "d", info: "Un ATR 72 depuis un aéroport plus petit qu'une maison." },
+      q5: { rep: "a", info: "Des gyros matin, midi et soir évidemment." },
+      q6: { rep: "c", info: "Le 1000 Bornes face au lac de Roselend !" }
+    };
+
+    const form = document.getElementById("quiz-form");
+    const resultBox = document.getElementById("quiz-result");
+    const scoreEl = document.getElementById("quiz-score");
+    const msgEl = document.getElementById("quiz-message");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      let score = 0;
+      const total = Object.keys(bonnesReponses).length;
+
+      Object.keys(bonnesReponses).forEach((q) => {
+        const selected = form.querySelector(`input[name="${q}"]:checked`);
+        const fb = document.getElementById(`fb-${q}`);
+        if (!selected) {
+          fb.textContent = "⚠️ Tu n'as pas répondu à cette question !";
+          fb.className = "quiz-feedback warn";
+          return;
+        }
+        if (selected.value === bonnesReponses[q].rep) {
+          score++;
+          fb.textContent = `✅ Bravo ! ${bonnesReponses[q].info}`;
+          fb.className = "quiz-feedback ok";
+        } else {
+          fb.textContent = `❌ Raté ! ${bonnesReponses[q].info}`;
+          fb.className = "quiz-feedback ko";
+        }
+      });
+
+      scoreEl.textContent = `${score} / ${total}`;
+      if (score === total) {
+        msgEl.textContent = "Parfait ! Tes pouvoirs de la DGSE sont officiellement confirmés ❤️";
+      } else if (score >= 4) {
+        msgEl.textContent = "Très solide ! Tu connais presque tout de notre première année.";
+      } else {
+        msgEl.textContent = "Oula… je crois qu'il faut qu'on refasse un voyage pour réviser !";
+      }
+
+      resultBox.hidden = false;
+      resultBox.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
+    document.getElementById("btn-retry-quiz").addEventListener("click", () => {
+      form.reset();
+      resultBox.hidden = true;
+      document.querySelectorAll(".quiz-feedback").forEach(fb => {
+        fb.textContent = "";
+        fb.className = "quiz-feedback";
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>

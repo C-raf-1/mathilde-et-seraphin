@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grèce : Cyclades &amp; Athènes — Mathilde &amp; Séraphin</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- CSS et JS de Leaflet (pour la carte interactive) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <!-- Menu de navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo">M &amp; S ☀️</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../histoire.html">Notre Histoire</a></li>
+        <li><a href="../nous.html">Nous deux</a></li>
+        <li><a href="../voyage.html" class="active">Voyages</a></li>
+        <li><a href="../sport.html">Sport</a></li>
+        <li><a href="../bouffe.html">Bouffe</a></li>
+        <li><a href="../quizz.html">Quizz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- En-tête Grèce -->
+    <section class="page-header">
+      <a href="../voyage.html" class="back-link">← Retour aux voyages</a>
+      <h1>Grèce : Cyclades &amp; Athènes 🇬🇷</h1>
+      <p class="subtitle">31 août – 7 septembre 2026 • Des îles de rêve, des chats partout, des gyros à gogo et un atterrissage en ATR 72</p>
+
+      <!-- 4 badges façon tableau de bord -->
+      <div class="stats-strip">
+        <div class="stat-pill">✈️ <strong>Transports :</strong> Avion • Bateau • Vélo élec • ATR 72</div>
+        <div class="stat-pill">📍 <strong>Étapes :</strong> Mykonos • Paros • Naxos • Athènes</div>
+        <div class="stat-pill">🥙 <strong>Spécialité :</strong> Gyros matin, midi et soir</div>
+        <div class="stat-pill">🐱 <strong>Bonus :</strong> 1000 chats observés par bébou</div>
+      </div>
+
+      <!-- Mini-navigation entre les étapes -->
+      <div class="itineraire-pills">
+        <a href="#mykonos">1. Mykonos</a>
+        <span>→</span>
+        <a href="#paros">2. Paros</a>
+        <span>→</span>
+        <a href="#naxos">3. Naxos</a>
+        <span>→</span>
+        <a href="#athenes">4. Athènes</a>
+      </div>
+    </section>
+
+    <!-- Carte interactive Leaflet -->
+    <section class="map-section">
+      <h2>Notre itinéraire dans les Cyclades 🗺️</h2>
+      <p class="map-hint">Clique sur les marqueurs pour suivre notre parcours d'île en île.</p>
+      <div id="map-alpes"></div>
+    </section>
+
+    <!-- Les étapes du voyage -->
+    <section class="etapes-container">
+
+      <!-- ÉTAPE 1 : MYKONOS -->
+      <article class="etape-card" id="mykonos">
+        <div class="etape-header">
+          <span class="voyage-date">Jour 1</span>
+          <h2>Départ d'Orly &amp; escale à Mykonos ✈️</h2>
+        </div>
+        <p class="voyage-text">
+          Décollage depuis Orly direction Mykonos ! On en profite pour visiter la ville, ses ruelles blanches et bleues, et surtout... manger notre tout premier <strong>gyros</strong> du séjour (le début d'une grande histoire d'amour). Le soir, direction le port pour prendre le bateau vers Paros.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/visiteMykonos.jpg" alt="Visite de Mykonos">
+          <img src="../images/voyages/grece/premierGyrosGrece.jpg" alt="Notre premier gyros">
+          <img src="../images/voyages/grece/bateauMykonos.jpg" alt="Bateau le soir vers Paros">
+        </div>
+      </article>
+
+      <!-- ÉTAPE 2 : PAROS -->
+      <article class="etape-card" id="paros">
+        <div class="etape-header">
+          <span class="voyage-date">Jour 2</span>
+          <h2>Paros, mer &amp; chats partout 🐱</h2>
+        </div>
+        <p class="voyage-text">
+          Visite de la ville de Paros, baignade dans la mer turquoise et bien évidemment… séance d'observation intensive de tous les chats de l'île par bébou. On finit la journée en beauté avec un bon resto le soir.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/ruelleParos.jpg" alt="Ruelles de Paros">
+          <img src="../images/voyages/grece/chatParos.jpg" alt="Baignade et chats à Paros">
+          <img src="../images/voyages/grece/restoParos.jpg" alt="Resto du soir à Paros">
+        </div>
+      </article>
+
+      <!-- ÉTAPE 3 : NAXOS -->
+      <article class="etape-card" id="naxos">
+        <div class="etape-header">
+          <span class="voyage-date">Jours 3 à 7</span>
+          <h2>Naxos : la belle vie tout simplement 🏝️</h2>
+        </div>
+
+        <p class="jour-titre">Jour 3 : Arrivée à Naxos, piscine &amp; gyros</p>
+        <p class="voyage-text">
+          Départ en bateau pour Naxos, On découvre notre logement avec piscine, on se pose tranquille et le soir... gyros évidemment, on ne change pas une équipe qui gagne.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/bateauNaxos.jpg" alt="Bateau vers Naxos">
+          <img src="../images/voyages/grece/piscineNaxos.jpg" alt="Logement et piscine">
+          <img src="../images/voyages/grece/GyrosDuSoir.jpg" alt="Gyros du soir">
+        </div>
+
+        <p class="jour-titre">Jour 4 : Plage, run en amoureux &amp; craquage bonbons</p>
+        <p class="voyage-text">
+          Plage toute la journée + piscine pour bien récupérer, un petit run en amoureux (on reste sérieux même en vacances), puis énorme craquage le soir : on est allés s'acheter des bonbons haha.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/piscineNaxos2Grece.jpg" alt="Plage et piscine">
+          <img src="../images/voyages/grece/runAmoureuxGrece.jpg" alt="Run en amoureux">
+          <img src="../images/voyages/grece/craquageRepasGrece.jpg" alt="Le repa du soir">
+        </div>
+
+        <p class="jour-titre">Jour 5 : Exploration de l'île en vélo électrique</p>
+        <p class="voyage-text">
+          On loue des vélos électriques pour partir explorer l'île. Découverte de plein de plages magnifiques toutes plus belles les unes que les autres.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/velogrece.jpg" alt="Nos vélos électriques">
+          <img src="../images/voyages/grece/plageDecouverteGrece.jpg" alt="Plages découvertes">
+          <img src="../images/voyages/grece/paysagePlageGrece.jpg" alt="Paysages de Naxos">
+        </div>
+
+        <p class="jour-titre">Jour 6 : Chora &amp; coucher de soleil au temple</p>
+        <p class="voyage-text">
+          Visite de la ville principale de Naxos (car on logeait dans un autre coin trop sympa de l'île : <strong>Agios Prokopios</strong>). Et pour finir la journée en beauté, un coucher de soleil incroyable depuis le temple
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/villePNaxosGrece.jpg" alt="Ville principale de Naxos">
+          <img src="../images/voyages/grece/amoureuxTemple.jpg" alt="nous au temple Agios Prokopios">
+          <img src="../images/voyages/grece/CouchéSoleilTempleGrece.jpg" alt="Coucher de soleil au temple">
+        </div>
+
+        <p class="jour-titre">Jour 7 : Journée chill &amp; resto sur la plage</p>
+        <p class="voyage-text">
+          Grosse journée chill entre piscine et plage pour profiter à fond des derniers instants dans les Cyclades, et un super resto le soir les pieds dans le sable en amoureux.
+        </p>
+        <div class="voyage-photos photos-3">
+          <img src="../images/voyages/grece/chillPiscine.jpg" alt="Chill à la piscine">
+          <img src="../images/voyages/grece/restoVuePlageGrece.jpg" alt="resto sur la Plage à Naxos">
+          <img src="../images/voyages/grece/restoPlageGrece.jpg" alt="Resto en amoureux sur la plage">
+        </div>
+      </article>
+
+      <!-- ÉTAPE 4 : ATHÈNES -->
+      <article class="etape-card defender-card" id="athenes">
+        <div class="etape-header">
+          <span class="voyage-date">Jour 8</span>
+          <h2>Décollage en ATR 72 &amp; Athènes 🏛️</h2>
+        </div>
+        <p class="voyage-text">
+          Départ de Naxos depuis un aéroport littéralement plus petit qu'une maison, à bord d'un petit avion à hélices (ATR 72) direction Athènes. Visite de la capitale, du Parthénon et des musées avant le retour en France.
+        </p>
+        <div class="voyage-photos photos-4">
+          <img src="../images/voyages/grece/atr72grece.jpg" alt="l'ATR 72">
+          <img src="../images/voyages/grece/aeroportNaxos.jpg" alt="aeroport">
+          <img src="../images/voyages/grece/parthenonGrece.jpg" alt="Le Parthénon">
+          <img src="../images/voyages/grece/retourGrece.jpg" alt="Athènes avant le retour">
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Tops & Flops -->
+    <section class="tops-flops-section">
+      <h2>Les Tops &amp; Flops du voyage</h2>
+      <div class="tops-flops-grid">
+        <div class="tf-card tf-top">
+          <h3>⭐ Nos meilleurs souvenirs</h3>
+          <ul>
+            <li>Le coucher de soleil magique depuis le temple à Naxos.</li>
+            <li>L'exploration des plages en vélo électrique + le resto sur la plage.</li>
+            <li>Le décollage dans le tout petit aéroport de Naxos en ATR 72.</li>
+          </ul>
+        </div>
+        <div class="tf-card tf-flop">
+          <h3> Les petits délires</h3>
+          <ul>
+            <li>Le craquage bonbons du soir après avoir fait un run sérieux.</li>
+            <li>La consommation absolument indécente de gyros (et de caresses aux chats).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilan en chiffres -->
+    <section class="bilan-section">
+      <h2>Bilan en chiffres 📊</h2>
+      <div class="bilan-grid">
+        <div class="bilan-box">
+          <span class="bilan-num">3</span>
+          <small>villes &amp; îles visitées</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">3</span>
+          <small>vol en avion</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">2</span>
+          <small>bateaux</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">∞</span>
+          <small>gyros mangés</small>
+        </div>
+        <div class="bilan-box">
+          <span class="bilan-num">10/10</span>
+          <small>note du voyage</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fait avec amour (et du HTML/CSS) — Joyeux Noël ❤️</p>
+  </footer>
+
+  <!-- Script de la carte interactive Leaflet -->
+  <script>
+    const map = L.map('map-alpes').setView([37.45, 24.85], 8);
+
+    L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+      attribution: '© OpenStreetMap © OpenTopoMap',
+      maxZoom: 17
+    }).addTo(map);
+
+    const etapes = [
+      {
+        coords: [37.4467, 25.3289],
+        titre: "Mykonos ✈️",
+        note: "Arrivée d'Orly, visite et tout premier gyros !"
+      },
+      {
+        coords: [37.0853, 25.1489],
+        titre: "Paros 🐱",
+        note: "Baignade, chats partout et resto du soir."
+      },
+      {
+        coords: [37.0755, 25.3524],
+        titre: "Agios Prokopios (Naxos) 🏝️",
+        note: "Piscine, plages, vélo élec, run et bonbons !"
+      },
+      {
+        coords: [37.1036, 25.3764],
+        titre: "Naxos (Chora & Temple) 🌅",
+        note: "Visite de la ville et coucher de soleil au temple."
+      },
+      {
+        coords: [37.9838, 23.7275],
+        titre: "Athènes 🏛️",
+        note: "Arrivée en ATR 72, Parthénon et musées."
+      }
+    ];
+
+    const ligneCoords = [];
+    etapes.forEach(etape => {
+      L.marker(etape.coords)
+        .addTo(map)
+        .bindPopup(`<b>${etape.titre}</b><br>${etape.note}`);
+      ligneCoords.push(etape.coords);
+    });
+
+    const ligne = L.polyline(ligneCoords, {
+      color: '#e05780',
+      weight: 4,
+      dashArray: '8, 8'
+    }).addTo(map);
+
+    map.fitBounds(ligne.getBounds(), { padding: [45, 45] });
+  </script>
+</body>
+</html>
